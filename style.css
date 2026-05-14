@@ -1,1 +1,32 @@
-/* Add styles here */
+:root {
+  --bg-color: #f0f0f0;
+  --text-color: #333;
+  --card-bg: #f9f9f9;
+  --card-border: #ccc;
+  --primary-color: #007bff;
+  --primary-hover: #0056b3;
+  --button-text: #ffffff;
+  --transition-speed: 0.3s;
+}
+
+body.dark-theme {
+  --bg-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --card-bg: #2d2d2d;
+  --card-border: #444;
+  --primary-color: #375a7f;
+  --primary-hover: #2b4764;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
